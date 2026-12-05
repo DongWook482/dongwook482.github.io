@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://dongwook482.github.io/sitemap.xml
+Sitemap: https://dongwook482.github.io/cancelpath/sitemap.xml
